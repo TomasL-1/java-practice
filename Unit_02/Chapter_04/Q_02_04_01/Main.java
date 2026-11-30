@@ -3,6 +3,19 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        Scanner scannerObj = new Scanner(System.in);
+        while (true){
+            String name = scannerObj.nextLine();
+            if (!(name.equals("A girl has no name"))) {
+                 System.out.println("hello " + name+ "!");
+            }else{
+                System.out.println("*sweats profusely*");
+                break;
+            }
+            System.out.println("NEXT!");
+
+        }
+        scannerObj.close();
 
     }
 }

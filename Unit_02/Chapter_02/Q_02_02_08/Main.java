@@ -3,16 +3,21 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-Scanner scannerObj = new Scanner(System.in);
-int year = Integer.parseInt(scannerObj.nextLine());
-if (year % 4 == 0){
-    System.out.println("leap year");
-    }else if (!(year % 100 == 0) && year % 400 == 0){
-        System.out.println("leap year");
-}else{
-    System.out.println("not a leap year");
+    Scanner scannerObj = new Scanner(System.in);
+        int s1 = Integer.parseInt(scannerObj.nextLine());
+        int s2 = Integer.parseInt(scannerObj.nextLine());
+        int s3 = Integer.parseInt(scannerObj.nextLine());
 
-}
-scannerObj.close();
+        if (s1 + s2 <= s3 || s1 + s3 <= s2 || s2 + s3 <= s1) {
+            System.out.println("not a triangle");
+        } else if (s1 == s2 && s2 == s3) {
+            System.out.println("equilateral");
+        } else if (s1 == s2 || s1 == s3 || s2 == s3) {
+            System.out.println("isosceles");
+        } else {
+            System.out.println("scalene");
+        }
+
+        scannerObj.close();
     }
 }
